@@ -30,7 +30,7 @@ def check_start(battery, task_energy, expected_start):
     actual_start = can_start_mission(battery, task_energy)
     actual_status = get_robot_status(battery)
     assert actual_start == expected_start
-    print(f"Проверка пройдена: заряд {battery}% = {actual_status}, энергия миссии{task_energy}% = {actual_start}")
+    print(f"Проверка пройдена: заряд {battery}% = {actual_status}, энергия миссии {task_energy}% = {actual_start}")
 
 assert can_start_mission(80, 30) is True
 assert can_start_mission(21, 20) is True
